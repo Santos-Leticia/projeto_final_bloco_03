@@ -2,6 +2,9 @@ import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import Footer from './components/footer/Footer'
 import Navbar from './components/navbar/Navbar'
 import Home from './pages/home/Home'
+import FormCategoria from './components/categoria/formcategoria/FormCategoria'
+import DeletarCategoria from './components/categoria/deletarcategoria/DeletarCategoria'
+import ListaCategorias from './components/categoria/listacategorias/Listacategoria'
 
 function App() {
 return (
@@ -12,6 +15,10 @@ return (
                 <Routes>
                     <Route path="/" element={<Home />} />
                     <Route path="/home" element={<Home />} />
+                    <Route path="/listacategorias" element={<ListaCategorias/>} />
+                    <Route path="/cadastrarcategorias" element={<FormCategoria />} />
+                    <Route path='/editarcategoria/:id' element={<FormCategoria />} />
+                    <Route path="/deletarcategoria/:id" element={<DeletarCategoria />} />
                 </Routes>
             </div>
             <Footer />

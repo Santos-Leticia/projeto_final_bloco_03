@@ -1,3 +1,5 @@
+import ListaCategorias from "../../components/categoria/listacategorias/Listacategoria";
+
 function Home() {
   return (
     <>
@@ -19,6 +21,9 @@ function Home() {
           </div>
         </div>
       </div>
+
+                                  <ListaCategorias limite={5}/>
+
     </>
   );
 }
